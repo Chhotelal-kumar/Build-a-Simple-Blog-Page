@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Blog</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, Arial, sans-serif;
+      background: #f3f4f6;
+      color: #111827;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      color: white;
+      padding: 2.5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 2.5rem auto;
+      padding: 0 1rem;
+    }
+
+    .post {
+      background: white;
+      padding: 1.6rem 1.8rem;
+      border-radius: 12px;
+      margin-bottom: 1.6rem;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .post:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+    }
+
+    .post-title {
+      margin: 0 0 0.4rem;
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: #4f46e5;
+    }
+
+    .meta {
+      font-size: 0.85rem;
+      color: #6b7280;
+      margin-bottom: 0.9rem;
+    }
+
+    .excerpt {
+      font-size: 0.97rem;
+      color: #374151;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 2rem 1rem; }
+      .post { padding: 1.3rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tech Insights Blog</h1>
+    <p>Thoughts on development, design, and technology</p>
+  </header>
+
+  <div class="container">
+    <article class="post">
+      <h2 class="post-title">Getting Started with Web Development</h2>
+      <div class="meta">By Alex Carter · Jan 12, 2026</div>
+      <p class="excerpt">
+        Web development can feel overwhelming at first, but starting with the fundamentals of HTML, CSS, and JavaScript builds a strong foundation. In this post, we explore a simple roadmap to begin your journey and avoid common beginner mistakes.
+      </p>
+    </article>
+
+    <article class="post">
+      <h2 class="post-title">Why UI Design Matters More Than Ever</h2>
+      <div class="meta">By Priya Sharma · Feb 02, 2026</div>
+      <p class="excerpt">
+        Users form opinions about digital products in milliseconds. A clean, intuitive interface improves trust, engagement, and usability. Let’s look at the core principles of modern UI design and how they impact user experience.
+      </p>
+    </article>
+
+    <article class="post">
+      <h2 class="post-title">CSS Grid vs Flexbox: When to Use Each</h2>
+      <div class="meta">By Daniel Lee · Feb 18, 2026</div>
+      <p class="excerpt">
+        Both CSS Grid and Flexbox are powerful layout systems. Understanding their differences helps you choose the right tool for responsive design. This article compares real‑world scenarios where each shines.
+      </p>
+    </article>
+  </div>
+
+  <footer>
+    © 2026 Tech Insights Blog
+  </footer>
+</body>
+</html>
